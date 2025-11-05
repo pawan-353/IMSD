@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Defined Objects - Car</title>
+</head>
+<body>
+  <h2>User Defined Objects - Car</h2>
+
+  <script>
+    // Define a class named 'Car'
+    class Car {
+      // Constructor function
+      constructor(make, model, year) {
+        this.make = make;
+        this.model = model;
+        this.year = year;
+      }
+
+      // Accessor: Getter for Car
+      getCarDetails() {
+        return `Model: ${this.model} <br> Make: ${this.make} <br> Year: ${this.year}`;
+      }
+
+      // Accessor: Setter for Car
+      setCarDetails(make, model, year) {
+        this.make = make;
+        this.model = model;
+        this.year = year;
+      }
+
+      // Method to display Car details
+      startEngine() {
+        return `Model: ${this.model} <br> Make: ${this.make} <br> Year: ${this.year}<br>`;
+      }
+    }
+
+    // Create object (instance) from the Car class
+    const myCar = new Car("Toyota", "Camry", 2023);
+
+    // Access properties and call methods on the object
+    document.write("<strong>Car Details:</strong><br>");
+    document.write(myCar.startEngine() + "<br>");
+
+    // Update car details using setter
+    myCar.setCarDetails("Honda", "Civic", 2022);
+
+    // Display using getter method
+    document.write("<strong>Reassign Car Details using Setter:</strong><br>");
+    document.write("<strong>Access New Car Details using Getter:</strong><br>");
+    document.write(myCar.getCarDetails() + "<br>");
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Custom object Demo:</title>
+        <script>
+             let s1={
+                sid : 131,
+                sname : "Raju",
+                marks : 480,
+                
+                display: function(){
+                return this.sid+"-"+this.sname+"-"+this.marks;
+             }
+            for(let key in s1):
+            {
+                console.log(key+"--->"+s1[key]);
+             }
+             }
+             console.log("SID: "+s1.sid);
+             console.log("SNAME: "+s1.sname);
+             console.log("MARKS: "+s1.marks);
+
+             let res = s1.display();
+             document.write(res);
+            //  document.write(res);
+        </script>
+    </head>
+    <body>
+         <h1> Working with Custom Objects</h1>
+    </body>
+</html>

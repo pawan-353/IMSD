@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Factorial Calculator</h3>
+  <input id="num" type="number" placeholder="Enter a number">
+  <button onclick="fact()">Calculate</button>
+  <p id="output"></p>
+
+  <script>
+    function fact() {
+      let n = document.getElementById("num").value;
+      let f = 1;
+      for (let i = 1; i <= n; i++) {
+        f *= i;
+      }
+      document.getElementById("output").innerText = "Factorial: " + f;
+    }
+  </script>
+</body>
+</html>

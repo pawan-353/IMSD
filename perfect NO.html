@@ -1,0 +1,30 @@
+// write a javascript function find thr given number is perfect number or not.any number is said to be perfect then its sum of the proper division equal to the same number.
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Perfect Number Checker</title>
+  <script>
+    function checkPerfect() {
+      let number = parseInt(document.getElementById('num').value);
+      let sum = 0;
+      for (let i = 1; i < number; i++) {
+        if (number % i === 0) {
+          sum += i;
+        }
+      }
+      if (sum === number) {
+        document.getElementById('result').textContent = number + " is a Perfect Number.";
+      } else {
+        document.getElementById('result').textContent = number + " is NOT a Perfect Number.";
+      }
+    }
+  </script>
+</head>
+<body>
+  <h2>Perfect Number Checker</h2>
+  Enter a number:
+  <input type="number" id="num" />
+  <button onclick="checkPerfect()">Check</button>
+  <p id="result"></p>
+</body>
+</html>

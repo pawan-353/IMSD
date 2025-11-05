@@ -1,0 +1,9 @@
+/* External CSS styles */
+.external-paragraph {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  background-color: #ff5e5e;
+  padding: 12px;
+  border-left: 4px solid rgb(13, 13, 13);
+  border-right: 4px solid rgb(0, 0, 0);
+}

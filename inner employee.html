@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script >
+        function applychanges(){
+         let id =prompt("Enter ID value:");
+         let name =prompt("Enter your name:");
+         let age =prompt("Enter your age:");
+         document.getElementById("eid").innerHTML=id;
+	     document.getElementById("name").innerHTML="<b>"+name+"</b>";
+         document.getElementById("age").innerHTML=age;
+        }
+        </script>
+        
+    </head>
+    <body>
+        <label> ID:</label>
+     <p id="eid">   -       </p>
+        <label> NAME:</label>
+     <p id="name"></p>
+        <label> AGE:</label>
+     <p id="age"></p>
+
+     <button onclick="applychanges()">Apply Changes</button>
+    </body>
+</html>

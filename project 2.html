@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peer Review Project</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .styled-name {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      font-style: italic;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    #about img {
+      width: 150px;
+      border-radius: 50%;
+    }
+
+    .skills {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: #fff;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .skill-item img {
+      width: 30px;
+      height: 30px;
+    }
+
+    .projects, .recommendations {
+      margin-top: 20px;
+    }
+
+    .project, .recommendation {
+      background-color: #fff;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-left: 5px solid #333;
+    }
+
+    #recommend-form {
+      margin-top: 20px;
+    }
+
+    #recommend-form input {
+      padding: 8px;
+      width: 300px;
+    }
+
+    #recommend-form button {
+      padding: 8px 12px;
+      margin-left: 10px;
+    }
+
+    .home-icon {
+      font-size: 24px;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="styled-name">👋 Ravi Kishore</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Project Details</a>
+      <a href="#skills">Skills</a>
+      <a href="#recommendations">Recommendations</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="https://via.placeholder.com/150" alt="Profile Image" />
+    <p>Hi, I'm Ravi Kishore, a passionate developer with a love for clean code, efficient solutions, and continuous learning. I specialize in Python, C++, and web development.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python" />
+        <span>Python</span>
+      </div>
+      <div class="skill-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" alt="C++" />
+        <span>C++</span>
+      </div>
+      <div class="skill-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="HTML" />
+        <span>HTML/CSS</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">📌 Weather Dashboard using OpenWeather API</div>
+      <div class="project">📌 Portfolio Website with responsive design</div>
+      <div class="project">📌 Task Tracker with localStorage persistence</div>
+    </div>
+  </section>
+
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="recommendations" id="recommendation-list">
+      <div class="recommendation">🌟 Ravi is a detail-oriented developer who always delivers clean code.</div>
+      <div class="recommendation">🌟 Great collaborator and quick learner. Highly recommended!</div>
+      <div class="recommendation">🌟 Shows exceptional problem-solving skills and resilience.</div>
+    </div>
+
+    <div id="recommend-form">
+      <input type="text" id="new-recommendation" placeholder="Add your recommendation..." />
+      <button onclick="addRecommendation()">Submit</button>
+    </div>
+  </section>
+
+  <script>
+    function addRecommendation() {
+      const input = document.getElementById('new-recommendation');
+      const text = input.value.trim();
+      if (text) {
+        const list = document.getElementById('recommendation-list');
+        const div = document.createElement('div');
+        div.className = 'recommendation';
+        div.textContent = '🌟 ' + text;
+        list.appendChild(div);
+        input.value = '';
+        alert('✅ Recommendation submitted successfully!');
+      }
+    }
+  </script>
+
+</body>
+</html>

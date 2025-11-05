@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                text-align: center;
+                border: 20px;
+                background-color: rgb(186, 199, 199);
+            }
+            h2{
+                color: rgb(0, 0, 0);
+                
+            }
+        </style>
+        <script>
+            function findweekdayname(){
+                let day=parseInt(document.getElementById("wday").value);
+                if(day<1 || day>7)
+                {
+                    alert("INVALID Week day number. PLEASE Enter a valid NUmber:");
+                    document.getElementById("res").innerHTML="";
+                
+                }
+                else{
+                    switch(day)
+                    {
+                        case 1:
+                                document.getElementById("res").innerHTML="<b>SUNDAY<b>";
+                                break;
+                        case 2:
+                                document.getElementById("res").innerHTML="<b>MONDAY<b>";
+                                break;
+                        case 3:
+                                document.getElementById("res").innerHTML="<b>TUESDAY<b>";
+                                break;
+                        case 4:
+                                document.getElementById("res").innerHTML="<b>WEDNESDAY<b>";
+                                break;    
+                        case 5:
+                                document.getElementById("res").innerHTML="<b>THURSDAY<b>";
+                                break;
+                        case 6:
+                                document.getElementById("res").innerHTML="<b>FRIDAY<b>";
+                                break;
+                        case 7:
+                                document.getElementById("res").innerHTML="<b>SATURDAY<b>";
+                                break;   
+                        default:
+                                                 
+                    }
+                }
+            }
+        </script>
+    </head>
+    <body>
+      <h1 style="text-align: center;color:rgb(1, 1, 6)">FINDING WEEK DAY NAME:</h1>
+      week day name: <input type="number" id="wday" placeholder="Enter a Number(1-7)"><br>
+       <h2><b>WEEK NAME:</b></h2>
+    <p id="res"></p>
+    <button onclick="findweekdayname()">FIND WEEK NAME:</button>
+    </body>
+</html>

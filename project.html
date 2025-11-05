@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Homepage</title>
+  <style>
+    /* Reset and base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .logo {
+      max-width: 150px;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin-top: 10px;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+    }
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Banner */
+    .banner {
+      background-color: #e0e0ff;
+      padding: 40px;
+      text-align: center;
+    }
+    .banner h1 {
+      font-size: 2.5em;
+    }
+    .banner p {
+      font-size: 1.2em;
+    }
+
+    /* Main content columns */
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 40px;
+    }
+    .columns article {
+      background-color: white;
+      padding: 20px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+    .columns img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+    }
+    .footer-left img {
+      max-width: 100px;
+    }
+    .footer-right {
+      text-align: right;
+      align-self: center;
+    }
+
+    /* Interactivity */
+    nav ul li a:hover,
+    .columns article:hover {
+      transition: all 0.3s ease;
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Client Logo" class="logo" />
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h1>Welcome to Our World</h1>
+      <p>Your success starts here.</p>
+    </section>
+
+    <section class="columns">
+      <article>
+        <img src="image1.jpg" alt="Feature 1" />
+        <h2>Feature One</h2>
+        <p>Short description of feature one.</p>
+      </article>
+      <article>
+        <img src="image2.jpg" alt="Feature 2" />
+        <h2>Feature Two</h2>
+        <p>Short description of feature two.</p>
+      </article>
+      <article>
+        <img src="image3.jpg" alt="Feature 3" />
+        <h2>Feature Three</h2>
+        <p>Short description of feature three.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-left">
+      <img src="logo-small.png" alt="Small Logo" />
+    </div>
+    <div class="footer-right">
+      <p>&copy; 2025 Client Name. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

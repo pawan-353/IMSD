@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade Calculator</title>
+    <script>
+        function FindGrade() {
+            let s1 = parseInt(document.getElementById("toc").value); 
+            let s2 = parseInt(document.getElementById("cpp").value); 
+            let s3 = parseInt(document.getElementById("ase").value);
+            let s4 = parseInt(document.getElementById("dbms").value);
+            let s5 = parseInt(document.getElementById("dms").value); 
+
+            let total = s1 + s2 + s3 + s4 + s5;
+            let avg = total / 5;
+            let grade = "";
+
+            if (avg >= 75)
+                grade = "DISTINCTION";
+            else if (avg >= 60)
+                grade = "FIRST CLASS";
+            else if (avg >= 50)
+                grade = "SECOND CLASS";
+            else if (avg >= 40)
+                grade = "THIRD CLASS";
+            else
+                grade = "FAIL";
+
+            document.getElementById("res").innerHTML =
+                "<b>TOTAL:</b> " + total + "<br>" +
+                "<b>AVG:</b> " + avg.toFixed(2) + "<br>" +
+                "<b>GRADE:</b> " + grade;
+        }
+    </script>
+</head>
+<body>
+    <h1 style="text-align: center; color: rgb(215, 19, 35);">Calculating the Student Grade</h1>
+    TOC: <input type="number" id="toc"><br><br>
+    CPP: <input type="number" id="cpp"><br><br>
+    ASE: <input type="number" id="ase"><br><br>
+    DBMS: <input type="number" id="dbms"><br><br>
+    DMS: <input type="number" id="dms"><br><br>
+    <h2>Result:</h2>
+    <p id="res"></p>
+    <button onclick="FindGrade()">Find GRADE</button>
+</body>
+</html>
